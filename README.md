@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Spectra Cursor" width="100%">
+  <img src="Banner.png" alt="Spectra Cursor" width="100%">
 </p>
 
 # ✨ Spectra Cursor
