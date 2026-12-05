@@ -1,8 +1,6 @@
-<div align="center">
-
-<!-- Put your logo at docs/logo.png and uncomment the line below
-<img src="docs/logo.png" width="120" alt="Spectra Cursor logo">
--->
+<p align="center">
+  <img src="banner.png" alt="Spectra Cursor" width="100%">
+</p>
 
 # ✨ Spectra Cursor
 
